@@ -1,0 +1,6 @@
+# Local QA artifacts (screenshots) — not part of the site
+qa/
+
+# OS junk
+.DS_Store
+Thumbs.db

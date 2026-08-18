@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Beacon GEO | Let's Talk</title>
+<meta name="description" content="Contact Beacon GEO — generative engine optimization for Chinese brands going global. We reply within 24 hours.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ======== Nav ======== -->
+<header class="nav" id="top">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="Beacon home">
+      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="7" fill="#0071e3"/>
+        <path d="M32 13a19 19 0 0 1 19 19" stroke="#0071e3" stroke-width="5" stroke-linecap="round"/>
+        <path d="M32 22.5a9.5 9.5 0 0 1 9.5 9.5" stroke="#0071e3" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+      </svg>
+      Beacon
+      <span class="brand-zh">灯塔 GEO</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="case-studies.html">Case Studies</a></li>
+      <li><a href="workflow.html">Workflow</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a class="btn btn-primary btn-sm nav-cta" href="book.html">预约 GEO 诊断报告 <span>Book Diagnosis</span></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" aria-hidden="true">
+  <nav>
+    <a href="index.html"><span><span class="en">Home</span><span class="cn">首页</span></span><span aria-hidden="true">→</span></a>
+    <a href="services.html"><span><span class="en">Services</span><span class="cn">服务介绍</span></span><span aria-hidden="true">→</span></a>
+    <a href="case-studies.html"><span><span class="en">Case Studies</span><span class="cn">案例研究</span></span><span aria-hidden="true">→</span></a>
+    <a href="workflow.html"><span><span class="en">Workflow</span><span class="cn">工作流程</span></span><span aria-hidden="true">→</span></a>
+    <a href="about.html"><span><span class="en">About</span><span class="cn">关于我们</span></span><span aria-hidden="true">→</span></a>
+    <a href="contact.html"><span><span class="en">Contact</span><span class="cn">联系我们</span></span><span aria-hidden="true">→</span></a>
+  </nav>
+  <div class="drawer-cta">
+    <a class="btn btn-primary btn-lg" href="book.html">预约 GEO 诊断报告 <span>Book Diagnosis</span></a>
+  </div>
+</div>
+
+<main>
+
+<!-- ======== Page hero ======== -->
+<section class="page-hero soft">
+  <div class="container">
+    <p class="eyebrow" style="justify-content:center;">Contact <span class="zh">联系我们</span></p>
+    <h1>Let's talk about<br>your brand in AI.</h1>
+    <p class="zh" style="font-size:1.35rem; color:var(--text-3);">聊聊你的品牌，在 AI 世界里的位置。</p>
+    <p class="lead">Tell us where you are and where you're headed. We reply within 24 hours — in English or 中文.</p>
+  </div>
+</section>
+
+<!-- ======== Form + info ======== -->
+<section class="section">
+  <div class="container">
+    <div class="split">
+      <!-- Form -->
+      <div class="reveal">
+        <h2 style="font-size:1.7rem; margin-bottom:8px;">Send us a message<span class="zh" style="display:block; font-size:0.7em; color:var(--text-3); margin-top:6px;">给我们留言</span></h2>
+        <p style="color:var(--text-2); margin-bottom:30px;">Fields marked <span style="color:#d70015;">*</span> are required. <span class="zh" style="font-size:0.95em;">带 * 为必填项。</span></p>
+        <form data-validate novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="c-name">Your name <span class="zh">姓名</span> <span style="color:#d70015;">*</span></label>
+              <input class="input" id="c-name" name="name" type="text" placeholder="e.g. Li Wei" data-required data-error="Please enter your name." autocomplete="name">
+              <p class="form-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="c-email">Work email <span class="zh">工作邮箱</span> <span style="color:#d70015;">*</span></label>
+              <input class="input" id="c-email" name="email" type="email" placeholder="you@company.com" data-required data-error="Please enter a valid email." autocomplete="email">
+              <p class="form-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="c-company">Company <span class="zh">公司</span></label>
+              <input class="input" id="c-company" name="company" type="text" placeholder="Your brand name" autocomplete="organization">
+              <p class="form-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="c-website">Website <span class="zh">官网</span></label>
+              <input class="input" id="c-website" name="website" type="url" placeholder="https://yourbrand.com">
+              <p class="form-error" aria-live="polite"></p>
+            </div>
+            <div class="field full">
+              <label for="c-interest">I'm interested in <span class="zh">我想了解</span></label>
+              <select class="select" id="c-interest" name="interest">
+                <option value="diagnosis">GEO Diagnosis 诊断审计</option>
+                <option value="content">AI Content Engineering 内容工程</option>
+                <option value="full">Full GEO System 完整 GEO 体系</option>
+                <option value="expansion">Market Expansion 出海拓展</option>
+                <option value="other">Something else 其他</option>
+              </select>
+              <p class="form-error" aria-live="polite"></p>
+            </div>
+            <div class="field full">
+              <label for="c-msg">Message <span class="zh">留言</span></label>
+              <textarea class="textarea" id="c-msg" name="message" placeholder="Tell us about your brand, your markets, and what winning looks like for you…"></textarea>
+              <p class="form-error" aria-live="polite"></p>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-lg btn-block" style="margin-top:26px;" type="submit">Send message <span class="zh" style="font-size:0.85em;">发送留言</span></button>
+        </form>
+        <div class="form-success">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+          <h3>Message sent. Thank you!<span class="zh" style="display:block; font-size:0.7em; color:var(--text-3); margin-top:6px;">留言已发送，感谢您！</span></h3>
+          <p>We'll get back to you within 24 hours. <span class="zh" style="font-size:0.95em;">我们会在 24 小时内回复您。</span></p>
+        </div>
+      </div>
+
+      <!-- Info -->
+      <div class="reveal d1">
+        <h2 style="font-size:1.7rem; margin-bottom:30px;">Reach us directly<span class="zh" style="display:block; font-size:0.7em; color:var(--text-3); margin-top:6px;">直接联系</span></h2>
+        <div class="info-list">
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+            </div>
+            <div>
+              <h4>Email <span class="zh">邮箱</span></h4>
+              <p><a href="mailto:hello@beacongeo.example">hello@beacongeo.example</a></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </div>
+            <div>
+              <h4>WeChat · WhatsApp <span class="zh">微信 · 国际版</span></h4>
+              <p><a href="contact.html">beacongeo</a> · <a href="contact.html">+1 (555) 010-2030</a></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h4>Offices <span class="zh">办公室</span></h4>
+              <p>Shenzhen <span class="zh">深圳</span> · Singapore <span class="zh">新加坡</span> · Los Angeles <span class="zh">洛杉矶</span></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <h4>Response time <span class="zh">响应时间</span></h4>
+              <p>Within 24 hours, Mon–Fri · <span class="zh" style="font-size:0.95em;">周一至周五 24 小时内回复</span></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div>
+              <h4>Languages <span class="zh">语言</span></h4>
+              <p>English · 中文 · Español · 日本語 · Deutsch</p>
+            </div>
+          </div>
+        </div>
+        <p style="margin-top:34px;"><a class="btn btn-dark" href="book.html">Or book a diagnosis directly <span class="zh" style="font-size:0.85em;">或直接预约诊断</span> <span aria-hidden="true">→</span></a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== CTA ======== -->
+<section class="cta-band">
+  <div class="container">
+    <h2>Prefer to start with data?</h2>
+    <p class="zh" style="font-size:1.25rem;">更想从数据开始？</p>
+    <p class="lead">Book a free GEO diagnosis — five business days to a complete picture of your AI visibility.</p>
+    <div class="hero-cta" style="margin-top:0;">
+      <a class="btn btn-primary btn-lg" href="book.html">预约 GEO 诊断报告 <span>Book Diagnosis</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ======== Footer ======== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="brand" href="index.html">
+          <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <circle cx="32" cy="32" r="7" fill="#0071e3"/>
+            <path d="M32 13a19 19 0 0 1 19 19" stroke="#0071e3" stroke-width="5" stroke-linecap="round"/>
+            <path d="M32 22.5a9.5 9.5 0 0 1 9.5 9.5" stroke="#0071e3" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+          </svg>
+          Beacon<span class="brand-zh">灯塔 GEO</span>
+        </a>
+        <p class="footer-blurb">Generative Engine Optimization for Chinese brands going global.<br><span class="zh" style="font-size:0.95em;">中国出海品牌的生成式引擎优化伙伴。</span></p>
+      </div>
+      <div class="footer-col">
+        <h4>Services <span class="zh" style="font-weight:400; color:var(--text-3);">服务</span></h4>
+        <ul>
+          <li><a href="services.html#audit">GEO Audit &amp; Diagnosis</a></li>
+          <li><a href="services.html#content">AI Content Engineering</a></li>
+          <li><a href="services.html#citation">Citation &amp; Authority</a></li>
+          <li><a href="services.html#semantic">Semantic Optimization</a></li>
+          <li><a href="services.html#monitor">Visibility Monitoring</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company <span class="zh" style="font-weight:400; color:var(--text-3);">公司</span></h4>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="case-studies.html">Case studies</a></li>
+          <li><a href="workflow.html">Workflow</a></li>
+          <li><a href="book.html">Book a diagnosis</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact <span class="zh" style="font-weight:400; color:var(--text-3);">联系</span></h4>
+        <ul>
+          <li><a href="mailto:hello@beacongeo.example">hello@beacongeo.example</a></li>
+          <li><a href="contact.html">WeChat · WhatsApp</a></li>
+          <li>Shenzhen <span class="zh" style="font-size:0.9em;">深圳</span> · Singapore <span class="zh" style="font-size:0.9em;">新加坡</span> · Los Angeles <span class="zh" style="font-size:0.9em;">洛杉矶</span></li>
+          <li>Mon–Fri · 9:00–18:00 CST <span class="zh" style="font-size:0.9em;">周一至周五</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>© <span data-year>2026</span> Beacon. All rights reserved. <span class="zh">版权所有。</span></p>
+      <p>* Case metrics shown are illustrative for demonstration purposes. <span class="zh">案例数据为演示示例。</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
